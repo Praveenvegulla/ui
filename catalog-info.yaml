@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ui
+  description: Sample service with CI/CD
+  annotations:
+    github.com/project-slug: backstage2k26-cpu/ui
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/guest
